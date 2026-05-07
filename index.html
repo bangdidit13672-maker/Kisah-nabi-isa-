@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kisah Yesus & Nabi Isa</title>
+
+  <style>
+    /* Menggunakan style dari kode sebelumnya dengan sedikit tambahan warna */
+    *{ margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body{ background:#f0f2f5; color:#333; line-height:1.7; }
+    header{ background: linear-gradient(135deg, #2c3e50, #4ca1af); color:white; padding:60px 20px; text-align:center; }
+    nav{ background:#1a1a1a; padding:15px; text-align:center; position:sticky; top:0; z-index:999; }
+    nav a{ color:white; text-decoration:none; margin:0 15px; font-weight:bold; }
+    .container{ width:90%; max-width:1100px; margin:auto; padding:40px 0; }
+    .section-title{ text-align:center; margin-bottom:40px; border-bottom: 2px solid #4ca1af; display: inline-block; width: 100%; padding-bottom: 10px; }
+    
+    /* Tab Styling */
+    .tabs{ display:flex; justify-content:center; gap:10px; margin-bottom:20px; }
+    .tab-btn{ padding:12px 25px; border:none; background:#ccc; border-radius:5px; cursor:pointer; font-weight:bold; }
+    .tab-btn.active{ background:#2c3e50; color:white; }
+    .tab-content{ display:none; background:white; padding:30px; border-radius:10px; shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .tab-content.active{ display:block; animation: fadeIn 0.5s; }
+
+    /* Card Styling */
+    .cards{ display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+    .card{ background:white; padding:20px; border-radius:10px; box-shadow:0 4px 8px rgba(0,0,0,0.1); }
+    
+    footer{ background:#1a1a1a; color:white; text-align:center; padding:20px; margin-top:40px; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kisah Yesus & Nabi Isa AS</h1>
+    <p>Perbandingan Perspektif Kristen dan Islam</p>
+  </header>
+
+  <nav>
+    <a href="#kehidupan">Kehidupan & Sahabat</a>
+    <a href="#akhir-hayat">Akhir Hayat</a>
+    <a href="#kebangkitan">Kebangkitan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <div class="container">
+    
+    <section id="kehidupan">
+      <div class="section-title"><h2>Kehidupan & Sahabat</h2></div>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="openTab(event, 'kristen1')">Perspektif Kristen</button>
+        <button class="tab-btn" onclick="openTab(event, 'islam1')">Perspektif Islam</button>
+      </div>
+
+      <div id="kristen1" class="tab-content active">
+        <h3>Yesus dan 12 Murid</h3>
+        <p>Yesus memilih 12 rasul (seperti Petrus, Yohanes, dan Yakobus) untuk menyebarkan Injil. Ia mengajar dengan perumpamaan dan menunjukkan kasih melalui mukjizat. Sahabat-sahabat-Nya adalah orang biasa yang diubah menjadi penginjil besar.</p>
+      </div>
+      <div id="islam1" class="tab-content">
+        <h3>Nabi Isa dan Hawariyun</h3>
+        <p>Nabi Isa AS didampingi oleh pengikut setia yang disebut <b>Al-Hawariyun</b>. Dalam Al-Qur'an, mereka menyatakan diri sebagai penolong agama Allah (Ansarullah) dan saksi atas risalah tauhid yang dibawa Isa AS.</p>
+      </div>
+    </section>
+
+    <section id="akhir-hayat" style="margin-top:50px;">
+      <div class="section-title"><h2>Cara Wafat / Akhir Hayat</h2></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Kristen: Penyaliban</h3>
+          <p>Yesus dihukum mati di atas kayu salib di bukit Golgota sebagai kurban penebus dosa umat manusia. Ia wafat setelah menyerahkan nyawa-Nya kepada Bapa, kemudian dikuburkan di dalam makam batu yang dijaga prajurit Romawi.</p>
+        </div>
+        <div class="card">
+          <h3>Islam: Diangkat ke Langit</h3>
+          <p>Islam meyakini bahwa Nabi Isa <b>tidak disalib dan tidak dibunuh</b>. Allah menyerupakan wajah orang lain (sering disebut pengkhianat atau salah satu murid) dengan Isa untuk disalib, sementara Isa AS diangkat langsung oleh Allah ke langit dalam keadaan hidup.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kebangkitan" style="margin-top:50px;">
+      <div class="section-title"><h2>Kebangkitan & Kedatangan Kembali</h2></div>
+      <div class="cards">
+        <div class="card">
+          <h3>Kristen: Hari Ketiga</h3>
+          <p>Yesus bangkit secara fisik dari kematian pada hari ketiga (Paskah). Ia menampakkan diri kepada murid-murid-Nya selama 40 hari sebelum naik ke surga. Umat Kristen menantikan kedatangan-Nya yang kedua kali di akhir zaman.</p>
+        </div>
+        <div class="card">
+          <h3>Islam: Turun di Akhir Zaman</h3>
+          <p>Nabi Isa akan turun kembali ke bumi di akhir zaman untuk membunuh Dajjal, mematahkan salib, dan memimpin umat manusia dalam keadilan. Setelah tugasnya selesai dan masa kepemimpinannya habis, barulah ia akan wafat secara alami seperti manusia lainnya.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" style="margin-top:50px;">
+      <div class="section-title"><h2>Kirim Pesan ke Admin</h2></div>
+      <div class="card" style="max-width: 600px; margin: auto;">
+        <p style="margin-bottom: 15px;">Pesan Anda akan otomatis diarahkan ke aplikasi Gmail.</p>
+        <form action="kirim.php" method="POST">
+    <label>Nama:</label><br>
+    <input type="text" name="nama" required style="width:100%; padding:10px; margin-bottom:10px;"><br>
+    
+    <label>Email Pengirim:</label><br>
+    <input type="email" name="email_pengirim" required style="width:100%; padding:10px; margin-bottom:10px;"><br>
+
+    <label>Pesan:</label><br>
+    <textarea name="pesan" required style="width:100%; height:100px; padding:10px;"></textarea><br>
+    
+    <button type="submit" style="background:#2c3e50; color:white; padding:10px 20px; border:none; cursor:pointer; width:100%;">
+        Kirim Sekarang
+    </button>
+</form>
+
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 - Website Perbandingan Kisah | Email: Bang.didit13673@gmail.com</p>
+  </footer>
+
+  <script>
+    function openTab(evt, tabName) {
+      var i, tabcontent, tablinks;
+      tabcontent = document.getElementsByClassName("tab-content");
+      for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].style.display = "none";
+      }
+      tablinks = document.getElementsByClassName("tab-btn");
+      for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].className = tablinks[i].className.replace(" active", "");
+      }
+      document.getElementById(tabName).style.display = "block";
+      evt.currentTarget.className += " active";
+    }
+  </script>
+
+</body>
+</html>
